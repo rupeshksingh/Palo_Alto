@@ -1,0 +1,11 @@
+output/
+__pycache__/
+.venv/
+
+.env
+
+_docx_extract.txt
+DEEPAGENTS_REFERENCE.md
+AGENT_PERFORMANCE.md
+CLAUDE.md
+palo_alto_ai_agent_strategy.docx
